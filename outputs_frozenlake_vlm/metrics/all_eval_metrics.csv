@@ -1,0 +1,4 @@
+method,mode,n_episodes,success_rate,avg_return,avg_steps,invalid_action_rate,format_error_rate
+sft,action_only,60,0.6166666666666667,0.19833333333333333,4.5,0.0,1.0
+grpo_action_only,action_only,60,0.0,-0.6131666666666667,26.666666666666668,0.0,1.0
+grpo_reasoning,reasoning,60,0.0,-0.6938333333333334,21.533333333333335,0.0,1.0

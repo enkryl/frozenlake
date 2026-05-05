@@ -1,0 +1,62 @@
+{
+  "input_ids": {
+    "type": "tensor",
+    "shape": [
+      1,
+      1175
+    ],
+    "dtype": "torch.int64",
+    "device": "cpu"
+  },
+  "attention_mask": {
+    "type": "tensor",
+    "shape": [
+      1,
+      1175
+    ],
+    "dtype": "torch.int64",
+    "device": "cpu"
+  },
+  "labels": {
+    "type": "tensor",
+    "shape": [
+      1,
+      1175
+    ],
+    "dtype": "torch.int64",
+    "device": "cpu"
+  },
+  "images": {
+    "type": "list",
+    "len": 1,
+    "items": [
+      {
+        "type": "list",
+        "len": 1,
+        "items": [
+          {
+            "type": "tensor",
+            "shape": [
+              17,
+              3,
+              512,
+              512
+            ],
+            "dtype": "torch.float32",
+            "device": "cpu"
+          }
+        ]
+      }
+    ]
+  },
+  "meta_first_items": [
+    {
+      "image_path": "/home/jovyan/ekrylova/omut_hw_vlm_agent/data_frozenlake_vlm/images/train/train_000076_step_001.png",
+      "expert_action": "Down",
+      "map_id": "train_000076",
+      "step_id": 1,
+      "target": "Down",
+      "n_supervised_tokens": 1
+    }
+  ]
+}

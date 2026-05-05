@@ -1,0 +1,4 @@
+split,n_rows,n_maps
+train,1800,300
+val,360,60
+test,360,60

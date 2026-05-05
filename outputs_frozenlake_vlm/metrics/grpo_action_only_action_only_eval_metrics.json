@@ -1,0 +1,10 @@
+{
+  "method": "grpo_action_only",
+  "mode": "action_only",
+  "n_episodes": 60,
+  "success_rate": 0.0,
+  "avg_return": -0.6131666666666667,
+  "avg_steps": 26.666666666666668,
+  "invalid_action_rate": 0.0,
+  "format_error_rate": 1.0
+}
